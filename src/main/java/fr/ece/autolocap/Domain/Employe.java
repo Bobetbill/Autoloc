@@ -22,4 +22,7 @@ public class Employe {
 
     @Enumerated(EnumType.STRING)
     private RoleEmployee role;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "agence_id_agence")
+    private Agence agence;
 }
